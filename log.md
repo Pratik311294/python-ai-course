@@ -17,3 +17,7 @@ day4-
 Build-contacts.py
 Learn-list,tuple,dict -
 Broke- override tuple
+
+day5-
+Build-passowrd & function
+Learn- built in secret use , function calls

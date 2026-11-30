@@ -21,3 +21,7 @@ Broke- override tuple
 day5-
 Build-passowrd & function
 Learn- built in secret use , function calls
+
+day6-
+Build - samml demo quiz.py
+learn - used If else,while, for, array list
